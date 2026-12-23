@@ -4,7 +4,7 @@ Two block people at work. One gives a bad order. The other follows it exactly. A
 
 Part of the [style library](../SKILL.md). Numbers marked (ours) are studio choices. The look is blocky low-poly 3D. The motion is pose-to-pose.
 
-Status: studied 23 December 2026 from one Reel. A private 8.4 s test with our own two characters was rendered the same day. No finished studio film has been made in this style yet.
+Status: studied 23 December 2026. One Reel was measured frame by frame. The account's five most-viewed Reels were then compared for hooks, structure and sound. A private 8.4 s test with our own two characters was rendered the same day. No finished studio film has been made in this style yet.
 
 ## Fit check
 Use it when:
@@ -21,10 +21,15 @@ Choose another style when:
 
 ## Rules that define it
 **Story**
-- Open on the machine or object doing something in the first second. No person, no words.
-- Order: hook, rule, bad order, pause, trap, montage, false win, reveal, fall.
+- Open with a confident claim, and put the thing that will break it in the same frame. Two ways work:
+  - **The machine says it.** An object moves and a sign says PASS. First words at about 1.5 to 2 s. The two biggest Reels do this.
+  - **A person says it.** A line of 5 to 9 words from frame 0, with the object already in hand or in view: a big saving, "it can't go wrong", or an odd question.
+- Then one person asks how it was checked: how many, who, when, where. This question turns the story in all five.
+- Give a real number before the turn and use it again at the end.
+- Leave one stretch of 3 to 8 s with no dialogue in the second half, where the object proves the point.
 - Plant every payoff in plain view first.
-- No dialogue after the reveal. Leave 4 to 5 seconds for faces and objects.
+- End on a second, smaller hit after the reveal: a last line of one to three words, or a silent look at the proof. No explanation, no follow card.
+- For an order followed exactly, use: hook, rule, bad order, pause, trap, montage, false win, reveal, fall.
 
 **Cut**
 - Hard cuts only. Median shot 1.3 s. Range 0.4 to 3 s.
@@ -65,9 +70,12 @@ Choose another style when:
 - Box centre y 1412, height 140, x 110 to 970 (ours). Keep all text out of y 0 to 330, y 1500 to 1920 and x above 1000. Set signs can sit higher only when the joke works without reading them.
 
 **Sound**
-- Voices lead. Small physical sounds: stamp, snap, paper.
-- Take the sound to nothing after the reveal. No sting.
+- Voices and physical sounds carry it. No music under dialogue.
+- Music only in the wordless montage, about 2 s, then out.
+- Give the object its own sound: snap, ding, clang, beep. It is the punctuation.
+- Drop to full silence once, at the reveal or just before the last line.
 - About -14 LUFS, true peak at or under -1.5 dB. No library song baked in.
+- The source uses no Instagram library song. Whether ours should add a quiet one in Edits is the owner's call for each post. Do not let it cover the silence.
 
 ## Template: 34 seconds, 1,020 frames
 | Frames | Shot | Job |
@@ -106,18 +114,20 @@ The rig cannot do these yet: walk cycles (legs are fixed), knees, folding paper,
 
 ## Acceptance checklist
 - [ ] With sound off, a new viewer can say what the bad order was and why it failed.
-- [ ] An object moves in the first 10 frames.
+- [ ] The first 2 s hold a confident claim and the object that will break it.
+- [ ] Someone asks how it was checked.
 - [ ] The viewer gets it before the character does.
 - [ ] Every pose change has a blink, face before hands, and lands on a word.
 - [ ] The pause before the trap line is at least 1 s with no caption.
 - [ ] The listener is doing something in every two-shot.
 - [ ] Hands do not pass through bodies, clothes or props. Check each held object at full size.
 - [ ] Heads do not cover a sign the viewer must read.
-- [ ] Nothing is said after the reveal.
+- [ ] After the reveal there is at most one line of three words or fewer.
+- [ ] No music plays under speech, and the sound drops out once.
 - [ ] No needed text enters the blocked areas.
 - [ ] Cast, room, objects and lines are ours.
 - [ ] A person listened to the full mix. If not, say so in the handoff.
-- [ ] An independent first viewer passed the private cut before the final package.
+- [ ] For a story Reel or software demo, an independent first viewer passed the private cut. A standalone meme does not wait for one.
 
 ## Do not copy
 - Any character from the reference: the intern in the yellow cap, the orange mechanical engineer, the green-capped machinist, the plum quality inspector, the blue-suited manager, or the charcoal and mustard engineer.

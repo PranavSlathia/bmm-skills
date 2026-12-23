@@ -17,7 +17,7 @@ This skill edits authorised audio; it does not authorise a script, a new perform
 
 Read the current brief and its exclusions in `$BMM_STUDIO`. Use only takes the user provided or specified. If none, ask for one raw take. A 20–40 s ordinary speaking sample is enough to start. A little room tone is useful. No special script required. Keep sources unchanged. Use fresh local version directories under `private/`. Never send audio, transcripts, facial footage or raw edit logs to a service or a shared folder. No training or identity model.
 
-Listen to the full short recording and check stream selection, language, noise, reverb, clipped peaks, offset, frame rate and any audio tail. The helper expects a single foreground speaker, first audio stream and isolated voice. Extract the correct track separately when necessary. With a music bed, preserve the original music timeline and edit clean speech stems first. Split long takes into smaller sections with time offsets.
+If you cannot hear audio, propose the cuts, measure the result and ask the speaker to listen before calling any join good. Listen to the full short recording and check stream selection, language, noise, reverb, clipped peaks, offset, frame rate and any audio tail. The helper expects a single foreground speaker, first audio stream and isolated voice. Extract the correct track separately when necessary. With a music bed, preserve the original music timeline and edit clean speech stems first. Split long takes into smaller sections with time offsets.
 
 ```sh
 LAB="${BMM_LAB:-$HOME/Library/Application Support/Build Me Maybe/Production}"

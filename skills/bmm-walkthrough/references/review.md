@@ -2,7 +2,7 @@
 
 Start with the dated cut. Match the frame numbers to that exact picture. Inspect the whole film once muted without a caption, then listen at normal speed. Describe what the viewer saw change before reading the proof claim. Separate a self-review, sampled frames, an independent viewer and an actual phone check.
 
-Keep this inspection separate from [independent comprehension](blind.md). An editor who knows the answer can diagnose an export. Only the fresh reviewer can supply the blind first reading. Use the destination’s actual dimensions, playback speed and display for final checks.
+Keep this inspection separate from [independent comprehension](../evidence-v1/references/blind.md). An editor who knows the answer can diagnose an export. Only the fresh reviewer can supply the blind first reading. Use the destination’s actual dimensions, playback speed and display for final checks.
 
 ## Make private inspection sheets
 

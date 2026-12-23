@@ -24,8 +24,8 @@ Start with the exact second someone would send a friend. Let a performer, accide
 
 ## Review like an editor
 
-Watch each export cold with sound, listen once without looking, then check crops and comprehension muted. Inspect the first frame and the frame where the viewer expects a response. Check speech gaps, especially any gap occupied by explanation. Keep earned silence. Check small-speaker audio, captions, sync, peak level and the last syllable. A technical pass cannot tell you whether a stranger laughed.
+Watch each export cold with sound, listen once without looking, then check crops and comprehension muted. Inspect the first frame and the frame where the viewer expects a response. If you cannot hear audio, measure it and ask a person to listen. Never report a listen that did not happen. Check speech gaps, especially any gap occupied by explanation. Keep earned silence. Check small-speaker audio, captions, sync, peak level and the last syllable. A technical pass cannot tell you whether a stranger laughed.
 
-Show the films directly and name the trade-off and strongest cut. Label temporary scores. Keep clean speech and effects available separately. Show it to someone who has not seen it before release. For private experiments disclose outstanding reviews and keep going. This skill has no posting, scheduling, emulator or external delivery step.
+Show the films directly and name the trade-off and strongest cut. Label temporary scores. Keep clean speech and effects available separately. Show it to someone who has not seen it before release. For private experiments disclose outstanding reviews and keep going. This skill has no posting, scheduling or external delivery step.
 
 [Adaptation notes and upstream sources](references/origins.md)

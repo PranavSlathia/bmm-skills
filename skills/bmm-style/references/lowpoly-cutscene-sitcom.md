@@ -116,7 +116,7 @@ A person must do these: approve the story and characters, judge the acting and h
 - [ ] Any quote from a real person is exact and sourced. Skit lines belong only to fictional characters.
 - [ ] A person listened to the full mix. If not, say so in the handoff.
 - [ ] The upload file has no Instagram library song.
-- [ ] An independent first viewer passed the private cut before the final package.
+- [ ] For a story Reel or software demo, an independent first viewer passed the private cut. A standalone meme does not wait for one.
 
 ## Do not copy
 - The headband mother, blond son, their clothes, voices or faces.
