@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Me Maybe · 03 · Music"
+  short_description: "Audition songs, separate stems and mix transitions"
+  default_prompt: "Use $bmm-music to compare soundtracks on the latest cut and give me the Instagram timings."

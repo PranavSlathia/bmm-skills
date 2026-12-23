@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Me Maybe · Cue timing"
+  short_description: "Time beats, speech and stem mixes to the picture"
+  default_prompt: "Use $bmm-sync to align this edit with the words and musical cues in my recording."

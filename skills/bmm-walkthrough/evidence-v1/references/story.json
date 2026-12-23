@@ -1,0 +1,28 @@
+{
+  "mode": "story",
+  "softwareDemo": false,
+  "maker": "",
+  "surface": "",
+  "problem": "",
+  "humanRole": "",
+  "otherRoles": "",
+  "result": "",
+  "story": {
+    "cut": "",
+    "takeaway": "",
+    "wrongReading": "",
+    "opening": "",
+    "payoff": "",
+    "correction": "",
+    "roughMuted": false,
+    "roughMatched": null,
+    "roughObservation": "",
+    "sources": [
+      {"beat": "", "kind": "", "evidence": "", "visibleLabel": ""}
+    ]
+  },
+  "shots": [
+    {"start": null, "action": null, "readable": null, "holdTo": null,
+     "before": "", "input": "", "outcome": "", "shortHoldReason": ""}
+  ]
+}

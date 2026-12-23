@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Build Me Maybe · Meme research</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:28px 5vw 80px;max-width:1260px;color:#261e1b;background:#faf3de;font:16px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif}header,.controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}header{border-bottom:2px solid;padding-bottom:12px}
+header,small,.tag{font:700 12px/1.4 ui-monospace,monospace;letter-spacing:.04em}h1,h2,h3{line-height:1.08;letter-spacing:-.035em}h1{font-size:clamp(39px,6.5vw,78px);margin:28px 0 16px}i{font-family:Georgia,serif;color:#8b2033}b.brand{background:#ffcc47;border:2px solid;padding:4px 8px;box-shadow:2px 2px}a{color:#711e2d;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{background:#ffe49e}p{max-width:86ch}.note{font-size:14px;color:#59483d;margin:7px 0}details{border-top:1px solid #baaa8a;padding:12px 0}summary{font-weight:700;cursor:pointer}summary:hover{color:#8b2033}li{margin-bottom:8px}ol,ul{padding-left:22px}section{margin:24px 0}.controls{background:#faf3de;border-block:1px solid #261e1b;padding:12px 0;margin:14px 0}input,select{max-width:100%;min-width:0;padding:9px;border:1px solid #7d694a;border-radius:5px;background:#fffdf7;color:inherit;font:inherit}input{flex:1 1 200px}article{background:#fffdf5;min-width:0;padding:18px;border:1px solid #dccca7;border-radius:8px;overflow-wrap:anywhere}article h3{font-size:20px;margin:12px 0;line-height:1.2}article h3 a{text-decoration:none;color:inherit}small,.tag{color:#873146}.tag{margin-top:13px;font-size:11px}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:12px}h2{margin-top:32px;font-size:32px}#formats{margin:14px 0}output{font-variant-numeric:tabular-nums}footer{border-top:2px solid;margin-top:25px;padding:10px 0}
+</style></head>
+<body><header><b class="brand">Build Me Maybe</b> <span>PRIVATE RESEARCH &nbsp; / &nbsp; @@WINDOW@@</span></header>
+<h1>The edit <i>after the line.</i></h1>
+<p>Watch the same moment in two edits. Where does each cut? What sound makes you anticipate the punchline? What would still work with the sound off?</p>
+<section>@@INFO@@</section>
+<details id="formats"><summary>Explore 207 formats by joke structure</summary><p>Study the structure before choosing any artwork. These are examples from the memegen-skill catalogue.</p>@@CATALOG@@</details>
+<h2>Reference links</h2>
+<div class="controls"><select id="source" aria-label="Source"><option value="">All sources</option>@@OPTIONS@@</select>
+<input type="search" id="query" aria-label="Filter references" placeholder="Search by title, channel or note"><output id="number" aria-live="polite">@@COUNT@@ links</output></div>
+<main>@@CARDS@@</main><footer>Local review · Links open the source only when clicked. Check footage and music permissions separately.</footer>
+<script>
+const field=document.querySelector('#query'),source=document.querySelector('#source'),count=document.querySelector('#number'),cards=[...document.querySelectorAll('article')];
+function update(){let n=0;for(const card of cards){card.hidden=Boolean(source.value&&source.value!==card.dataset.source)||!card.textContent.toLowerCase().includes(field.value.trim().toLowerCase());if(!card.hidden)n++}count.textContent=n+' of '+cards.length+' links'}
+field.addEventListener('input',update);source.addEventListener('change',update);
+</script></body></html>

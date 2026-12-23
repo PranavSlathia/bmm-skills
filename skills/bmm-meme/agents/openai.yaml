@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Me Maybe · Meme research"
+  short_description: "Find recent edits and study the timing of a joke"
+  default_prompt: "Use $bmm-meme to compare recent public edits, group repeat uploads, and explain what changes the joke."

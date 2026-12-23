@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Private viewing</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#111;color:#fff;font:18px/1.5 system-ui;display:grid;place-items:center;min-height:100dvh}
+main{max-width:34rem;padding:1.5rem}button,textarea{font:inherit;border-radius:.6rem;padding:.7rem 1rem;border:none}
+button{cursor:pointer;margin:.6rem .6rem 0 0;background:#ffda73;color:#151515;font-weight:600}
+#decline{background:#333;color:white}textarea{display:block;width:100%;margin-top:1rem}
+video{max-width:100vw;max-height:100dvh;object-fit:contain;pointer-events:none}p{margin-top:0}
+</style>
+<main id="entry"><p>Watch once, silently, at normal speed. If you know this clip or what it is meant to say, stop here.</p>
+<button id="start">I’m new to this. Play once</button><button id="decline">I have prior context</button></main>
+<video muted playsinline disablepictureinpicture disableremoteplayback hidden></video>
+<main hidden id="answer"><form><label>QUESTION<textarea required rows="6" maxlength="6000"></textarea></label>
+<button>Save first response</button><button type="button" id="recognise">I recognised it</button></form></main>
+<main id="result" role="status" hidden></main>
+<script>
+const el=s=>document.querySelector(s), movie=el('video')
+let active=false, stopped=false
+const post=(action,value={})=>fetch(action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(value)}).then(r=>{if(!r.ok)throw Error('unavailable')})
+function end(text){
+  active=false;stopped=true;movie.pause()
+  for(const part of document.querySelectorAll('main,video'))part.hidden=true
+  el('#result').textContent=text;el('#result').hidden=false
+}
+function stop(){
+  if(stopped)return
+  end('Viewing stopped. No answer accepted.')
+  post('stop').catch(()=>{})
+}
+el('#decline').onclick=el('#recognise').onclick=stop
+el('#start').onclick=()=>{
+  el('#entry').hidden=true
+  movie.hidden=false;movie.muted=true;movie.src='film'
+  movie.play().catch(stop)
+}
+movie.onplaying=()=>{active=true;if(document.hidden)stop()}
+movie.onseeking=movie.onerror=stop
+movie.onratechange=()=>{if(movie.playbackRate!==1)stop()}
+movie.onpause=()=>{if(active&&!movie.ended)stop()}
+document.onvisibilitychange=()=>{if(document.hidden&&el('#entry').hidden&&!stopped)stop()}
+movie.onended=async()=>{
+  if(!active||stopped)return
+  active=false
+  const box=movie.getBoundingClientRect()
+  try {
+    await post('ended',{width:Math.round(box.width),height:Math.round(box.height)})
+    movie.hidden=true;el('#answer').hidden=false;el('textarea').focus()
+  }catch{stop()}
+}
+el('form').onsubmit=async e=>{
+  e.preventDefault()
+  const text=el('textarea').value
+  if(stopped||!text.trim())return
+  if(e.submitter)e.submitter.disabled=true
+  try{await post('answer',{text});end('Saved. Thank you.')}
+  catch{end('No response confirmed. Please tell the organiser.')}
+}
+</script>
+</html>

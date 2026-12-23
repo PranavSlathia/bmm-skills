@@ -1,0 +1,10 @@
+{
+  "maker":"", "mode":"", "surface":"", "product":"", "stage":"",
+  "targetBuild":"", "runningBuild":"", "checkedAt":"", "buildSource":"", "observedScreen":"", "runtimeInspected":false,
+  "publicEvidence":"", "changeFrom":"", "deltaEvidence":"", "availability":"",
+  "permissionsConfirmed":false, "safeSampleOnly":false, "fixture":"", "baseline":"", "reset":"",
+  "rehearsedEndToEnd":false, "rehearsalMatched":false, "rehearsalResult":"", "rehearsalEvidence":"",
+  "failureChecked":false, "failureCase":"", "failureObserved":"", "resetVerified":false,
+  "problem":"", "result":"", "humanRole":"", "appRole":"",
+  "shots":[{"start":null,"action":null,"readable":null,"holdTo":null,"before":"","input":"","focus":"","movement":"","outcome":"","recovery":"","shortHoldReason":""}]
+}

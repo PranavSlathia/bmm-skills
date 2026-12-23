@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product walkthroughs · Build Me Maybe"
+  short_description: "Verify demos and isolate first viewings of Studio Reels"
+  default_prompt: "Use $bmm-walkthrough to plan a product demonstration for this release, identify the real proof and stop before recording."

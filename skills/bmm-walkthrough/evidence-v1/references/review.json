@@ -1,0 +1,8 @@
+{
+  "clip":"", "reviewer":"", "method":"", "freshContext":false, "onlyMutedClip":false,
+  "firstId":"", "firstResponseSaved":false, "firstRetelling":"", "problemSeen":"", "actionSeen":"", "resultSeen":"",
+  "humanVsApp":"", "rolesSeen":"", "uncertainty":"", "proofAt":null, "sampling":"",
+  "independentPlayback":false, "playbackId":"", "playbackReviewer":"", "playbackRetelling":"",
+  "takeawayMatches":null, "wrongReadingRuledOut":null, "playbackMatches":null, "comparison":"", "actionMatches":null, "outcomeMatches":null, "rolesMatch":null,
+  "noInventedEffect":null, "mutedAtSpeed":false, "destinationChecked":false, "claimsChecked":false, "privacyChecked":false, "buildRechecked":false
+}

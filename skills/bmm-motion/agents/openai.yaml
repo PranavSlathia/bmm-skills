@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Me Maybe · Motion lab"
+  short_description: "Create and track objects for studio shots"
+  default_prompt: "Use $bmm-motion to build and verify the motion for this shot using the local studio tools."

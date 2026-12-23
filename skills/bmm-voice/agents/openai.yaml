@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Me Maybe · Voice edit"
+  short_description: "Clean real narration and retime words and picture"
+  default_prompt: "Use $bmm-voice to polish my recorded take, keep my delivery and show every edit."

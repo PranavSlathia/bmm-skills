@@ -1,0 +1,4 @@
+interface:
+  display_name: "BMM Meme Director"
+  short_description: "Direct absurd, sound-led cuts from real footage"
+  default_prompt: "Use $bmm-meme-director to turn my footage into distinct private comedy cuts with sound."

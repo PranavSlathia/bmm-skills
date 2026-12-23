@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Me Maybe · Style library"
+  short_description: "Pick a studied video style or add a new one from a reference"
+  default_prompt: "Use $bmm-style to check whether this story fits a studied style, then follow its recipe for a private first cut."
