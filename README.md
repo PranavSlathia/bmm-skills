@@ -50,6 +50,12 @@ find ~/.agents/skills ~/.claude/skills -type l -lname "$HOME/.bmm-skills/*" -del
 rm -rf ~/.bmm-skills
 ```
 
-## Credits
+## Suggest a change
+
+Open an issue or a pull request. Only the owner can approve and merge one.
+
+## Licence and credits
+
+[MIT](LICENSE), except where a skill includes its own licence.
 
 `cinetic-studio` is by [Leonxlnx](https://github.com/Leonxlnx/cinetic) under its own [MIT licence](skills/cinetic-studio/LICENSE.txt). Other sources are credited in [bmm-meme](skills/bmm-meme/references/sources.md) and [bmm-meme-director](skills/bmm-meme-director/references/origins.md). These licences cover the tools, not any footage or music you use with them.
